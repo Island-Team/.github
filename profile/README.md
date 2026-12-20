@@ -1,14 +1,12 @@
 <div align="center">
 
-<a href="https://os-island.com"><img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-logo.png" width="88" alt="Island Team logo"></a>
+<a href="https://os-island.com"><img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-mark.png" width="88" alt="Island Team logo"></a>
 
 # Island Team
 
 **Open foundations for embodied intelligence**
 
 [Website](https://os-island.com) · [IslandOS source](https://github.com/Island-Team/isos-aether) · [Repositories](https://github.com/orgs/Island-Team/repositories)
-
-<img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-hero.png" width="720" alt="Island Team illustration connecting sensing, intelligence, guarded execution, and robotics">
 
 </div>
 
