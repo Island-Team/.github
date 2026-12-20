@@ -3,7 +3,7 @@
 <a href="https://os-island.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-banner-dark.svg">
-    <img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-banner.svg" width="100%" alt="Island Team — We aim for what’s out of reach. A butterfly rests on a robotic finger.">
+    <img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-banner.svg" width="100%" alt="Island Team — We aim for what’s out of reach. A butterfly opens its wings between a human hand and a robotic hand.">
   </picture>
 </a>
 
