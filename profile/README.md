@@ -2,12 +2,10 @@
 
 <a href="https://os-island.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-mark-dark.png">
-    <img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-mark.png" width="88" alt="Island Team logo">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/Island-Team/.github/master/assets/island-team-banner.svg" width="100%" alt="Island Team — We aim for what’s out of reach. A butterfly rests on a robotic finger.">
   </picture>
 </a>
-
-# Island Team
 
 **Rapid robot deployment with IsOS**
 
@@ -34,6 +32,10 @@ Imagine a robot trying to pick up a red cup. A milk carton blocks the table came
 - [YOLO-v11 training pipeline](https://github.com/Island-Team/YOLO-v11-training_pipeline) — train object detectors.
 
 ## Our team
+
+A shared passion for artificial intelligence, robotics, and life brings us together. Our work begins with dreams that seem out of reach. Mathematics gives us a common language and the freedom to experiment lets us test new ideas.
+
+“Island” is simply our name. It has no particular meaning.
 
 **Agent** and **MachineLearning** develop planning software and models. **Arm**, **Base**, and **Hardware** build the physical systems. **FrontBackend** develops the web tools and services.
 
